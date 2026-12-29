@@ -98,13 +98,14 @@
 <section class="look" id="look">
   <div class="wrap">
     <h2>On your phone</h2>
-    <!-- MEDIA: swap each .slot for the real file. Sizes are in README.md. -->
     <div class="reel">
-      <div class="slot film" data-slot="trailer"><p>Trailer to come</p></div>
-      <div class="slot phone" data-slot="story"><p>Screenshot to come: the story page</p></div>
-      <div class="slot phone" data-slot="people"><p>Screenshot to come: the people in your life</p></div>
-      <div class="slot phone" data-slot="work"><p>Screenshot to come: work</p></div>
-      <div class="slot phone" data-slot="family"><p>Screenshot to come: the family tree</p></div>
+      <video class="film" controls preload="none" playsinline poster="{{root}}assets/media/trailer.webp" width="1920" height="1080" aria-label="Lifetimes trailer, 51 seconds: one life from birth to 75, shown on a phone. Captions are on screen and the sound is music only.">
+        <source src="{{root}}assets/media/trailer.mp4" type="video/mp4">
+      </video>
+      <figure><img src="{{root}}assets/media/story.webp" alt="A decision at age one: a spoon of green food, with the choices to eat it, spit it out or throw it at the wall" width="720" height="1608" loading="lazy"><figcaption>A decision at age one</figcaption></figure>
+      <figure><img src="{{root}}assets/media/work.webp" alt="The work page of a lead software engineer, with their performance and progress towards promotion" width="720" height="1608" loading="lazy"><figcaption>Work at 41</figcaption></figure>
+      <figure><img src="{{root}}assets/media/age75.webp" alt="The story page at age 75, at night, with the tree in autumn colours" width="720" height="1608" loading="lazy"><figcaption>Home at 75</figcaption></figure>
+      <figure><img src="{{root}}assets/media/family.webp" alt="The legacy page: five of the family on the grass by a young tree and a house" width="720" height="1608" loading="lazy"><figcaption>The family line</figcaption></figure>
     </div>
   </div>
 </section>

@@ -15,14 +15,12 @@ each page and writes `dist/`. Links are relative, so it works at
 | `src/js/page.js` | Scroll and slider, decisions, places |
 | `src/css/site.css` | All styles; colours are at the top |
 
-## Adding the screenshots and trailer
+## Screenshots and trailer
 
-They go in the `look` section of `src/pages/index.html`: one slot for the
-trailer (16:9) and four for phone screenshots (9:19.5, saved as WebP). Put the
-files in `src/assets/media/` and replace the `<p>` in each slot:
-
-    <img src="{{root}}assets/media/story.webp" alt="What it shows" width="1080" height="2340" loading="lazy">
-    <video src="{{root}}assets/media/trailer.mp4" poster="{{root}}assets/media/trailer.webp" controls preload="none" playsinline></video>
+In `src/assets/media/`, taken on a Nothing phone on 29 December 2026 with a
+test build of the game under a separate application id, so nobody's saved lives
+were touched. `tools/trailer.js` cuts the trailer from the phone recordings and
+sets it to the game's music. Retake them when the screens change.
 
 ## Art
 

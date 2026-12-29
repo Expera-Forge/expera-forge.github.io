@@ -73,6 +73,10 @@ for (const file of fs.readdirSync(path.join(src, 'pages'))) {
         image: `${site}/assets/og.jpg`, applicationCategory: 'GameApplication', operatingSystem: 'Android, iOS', gamePlatform: ['Android', 'iOS'],
         genre: ['Life simulator', 'Text-based game', 'Simulation'], playMode: 'SinglePlayer', inLanguage: 'en', publisher: org, author: org,
       },
+      {
+        '@type': 'VideoObject', name: 'Lifetimes trailer', description: 'One life in Lifetimes, from birth to 75, shown on a phone.',
+        thumbnailUrl: `${site}/assets/media/trailer.webp`, contentUrl: `${site}/assets/media/trailer.mp4`, uploadDate: '2026-12-29T12:00:00Z', duration: 'PT51S',
+      },
     );
   } else if (name !== '404') {
     graph.push({ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Lifetimes', item: `${site}/` }, { '@type': 'ListItem', position: 2, name: page.crumb, item: url }] });
