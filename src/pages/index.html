@@ -1,0 +1,135 @@
+<!--{
+ "title": "Lifetimes: a life simulator you live one year at a time",
+ "share": "Lifetimes: one life, a year at a time",
+ "description": "Lifetimes is a life simulator for Android and iPhone. Grow up, make the choices, grow old, then carry on as your child. Plays offline, no forced ads.",
+ "theme": "#2D3B4E"
+}-->
+<main id="main">
+<section class="life" data-life data-art="{{root}}assets/art/" aria-label="A life in Lifetimes, from one to ninety">
+  <div class="stage">
+    <picture class="still">
+      <source media="(max-width: 719px) and (orientation: portrait)" srcset="{{root}}assets/art/still-phone.webp">
+      <img src="{{root}}assets/art/still-wide.webp" alt="A city across a river at dawn. On the near bank stand a young tree, a slide and a swing." width="1600" height="1000" fetchpriority="high">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="hero">
+      <h1>One life,<br> a year at a time</h1>
+      <p>Lifetimes is a life simulator for Android and iPhone. Grow up, grow old, then carry on as your child.</p>
+      <div class="actions"><a class="button" href="#test">Help test it</a> <a class="quiet" href="#choices">Try a decision</a></div>
+    </div>
+    <div class="band">
+      <div class="who">
+        <div class="faces" aria-hidden="true"></div>
+        <p class="years"><span>Age</span> <b data-years>1</b></p>
+      </div>
+      <ol class="lines" role="list">
+        <li data-age="1" class="is-now"><img src="{{root}}assets/art/face-1.webp" alt="" width="72" height="72"><span class="at">Age 1</span><p>You let go of the sofa and took four steps on your own. Everybody shouted.</p></li>
+        <li data-age="8"><img src="{{root}}assets/art/face-8.webp" alt="" width="72" height="72"><span class="at">Age 8</span><p>The tooth fairy left you a coin and, by mistake, a receipt.</p></li>
+        <li data-age="16"><img src="{{root}}assets/art/face-16.webp" alt="" width="72" height="72"><span class="at">Age 16</span><p>You passed your driving test, and drove nowhere in particular just because you could.</p></li>
+        <li data-age="24"><img src="{{root}}assets/art/face-24.webp" alt="" width="72" height="72"><span class="at">Age 24</span><p>You moved into your own place, and ate dinner on the floor the first night.</p></li>
+        <li data-age="34"><img src="{{root}}assets/art/face-34.webp" alt="" width="72" height="72"><span class="at">Age 34</span><p>You met someone and talked until the place closed. It felt like you’d known them for years.</p></li>
+        <li data-age="46"><img src="{{root}}assets/art/face-46.webp" alt="" width="72" height="72"><span class="at">Age 46</span><p>You finally gave in and bought reading glasses. Menus are legible again.</p></li>
+        <li data-age="57"><img src="{{root}}assets/art/face-57.webp" alt="" width="72" height="72"><span class="at">Age 57</span><p>The house is quiet now the kids have gone. You still cook too much.</p></li>
+        <li data-age="66"><img src="{{root}}assets/art/face-66.webp" alt="" width="72" height="72"><span class="at">Age 66</span><p>You joined a morning walking group. The walking is half of it, and the gossip is the rest.</p></li>
+        <li data-age="76"><img src="{{root}}assets/art/face-76.webp" alt="" width="72" height="72"><span class="at">Age 76</span><p>You spent an evening telling the grandchildren stories from way back. They asked for more.</p></li>
+        <li data-age="90"><img src="{{root}}assets/art/face-90.webp" alt="" width="72" height="72"><span class="at">Age 90</span><p>You spent a quiet afternoon going back over it all, and didn’t want it any shorter.</p></li>
+      </ol>
+      <div class="walk">
+        <label for="age">Drag through the years, or scroll</label>
+        <input id="age" type="range" min="1" max="90" value="1">
+        <a href="#after">Skip ahead</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="after" id="after">
+  <div class="wrap">
+    <h2>When a life ends, the family carries on</h2>
+    <p>Play on as one of your children or, if you had none, as the person you married. You inherit what was left to you, and the lives before yours hang in the family tree.</p>
+  </div>
+  <img src="{{root}}assets/art/place-familytree.webp" srcset="{{root}}assets/art/place-familytree-800.webp 800w, {{root}}assets/art/place-familytree.webp 2480w" sizes="100vw" width="2480" height="1120" loading="lazy" alt="A family of four on the lawn by their house, under a big tree with three framed portraits hanging in it.">
+</section>
+
+<section class="choices" id="choices">
+  <div class="wrap" data-choices>
+    <div class="lead">
+      <h2>Every year asks you something</h2>
+      <p>These three are straight from the game. Pick one and see what it does to you.</p>
+    </div>
+    <div class="dilemmas">{{dilemmas}}
+    </div>
+  </div>
+</section>
+
+<section class="places" id="places">
+  <div class="wrap" data-places>
+    <h2>Born in one of 72 cities, and free to leave it</h2>
+    <div class="views">
+      <div class="view" id="p-school" role="tabpanel" aria-labelledby="t-school"><img src="{{root}}assets/art/place-high.webp" srcset="{{root}}assets/art/place-high-800.webp 800w, {{root}}assets/art/place-high.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="A brick high school with a sports field beside it, and students on the path."><p>Preschool to university, with clubs to join and 16 subjects to major in.</p></div>
+      <div class="view" id="p-work" role="tabpanel" aria-labelledby="t-work"><img src="{{root}}assets/art/place-downtown.webp" srcset="{{root}}assets/art/place-downtown-800.webp 800w, {{root}}assets/art/place-downtown.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="Office towers on a busy street, with people walking and a yellow taxi passing."><p>More than 60 lines of work, from the hospital ward to the launch pad. Or open a café and find out what rent is.</p></div>
+      <div class="view" id="p-home" role="tabpanel" aria-labelledby="t-home"><img src="{{root}}assets/art/place-suburb.webp" srcset="{{root}}assets/art/place-suburb-800.webp 800w, {{root}}assets/art/place-suburb.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="A family house on a quiet street with a scooter parked outside."><p>Rent, buy, move back in with your parents. What you drive is parked outside.</p></div>
+      <div class="view" id="p-pets" role="tabpanel" aria-labelledby="t-pets"><img src="{{root}}assets/art/place-petroom.webp" srcset="{{root}}assets/art/place-petroom-800.webp 800w, {{root}}assets/art/place-petroom.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="A living room with a tabby cat on the sofa and an old beagle asleep on the rug."><p>Dogs, cats, a parrot, a turtle. They grow old too.</p></div>
+      <div class="view" id="p-away" role="tabpanel" aria-labelledby="t-away"><img src="{{root}}assets/art/place-beach.webp" srcset="{{root}}assets/art/place-beach-800.webp 800w, {{root}}assets/art/place-beach.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="A beach with striped umbrellas, a lifeguard hut and sails on the water."><p>Eight kinds of trip, from a weekend away to the one you’ve talked about for years.</p></div>
+      <div class="view" id="p-memories" role="tabpanel" aria-labelledby="t-memories"><img src="{{root}}assets/art/place-photowall.webp" srcset="{{root}}assets/art/place-photowall-800.webp 800w, {{root}}assets/art/place-photowall.webp 1520w" sizes="(max-width: 900px) 100vw, 860px" width="1520" height="880" loading="lazy" alt="Someone in an armchair with a photo album, under framed pictures of a wedding, a baby and someone they lost."><p>The wedding, the baby, the one you lost. The frames fill up with what happened to you.</p></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Places in the game">
+      <button type="button" role="tab" id="t-school" aria-controls="p-school">School</button>
+      <button type="button" role="tab" id="t-work" aria-controls="p-work">Work</button>
+      <button type="button" role="tab" id="t-home" aria-controls="p-home">Home</button>
+      <button type="button" role="tab" id="t-pets" aria-controls="p-pets">Pets</button>
+      <button type="button" role="tab" id="t-away" aria-controls="p-away">Away</button>
+      <button type="button" role="tab" id="t-memories" aria-controls="p-memories">Memories</button>
+    </div>
+  </div>
+</section>
+
+<section class="promise" id="ads">
+  <div class="wrap">
+    <h2>An ad only plays if you tap the row that offers one</h2>
+    <div class="terms">
+      <p>There are three of those rows in the whole game: a clue to a secret achievement, a small windfall, and an old photo turning up. No choice is ever locked behind one.</p>
+      <p>It plays without a connection and there’s no account to make. Your lives are kept on your phone and in its own backup.</p>
+      <p>We sorted through 16,327 reviews of life simulators, all of four stars or fewer, before settling this. <a href="{{root}}life-sim-reviews/">Here’s what they said</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="look" id="look">
+  <div class="wrap">
+    <h2>On your phone</h2>
+    <!-- MEDIA: swap each .slot for the real file. Sizes are in README.md. -->
+    <div class="reel">
+      <div class="slot film" data-slot="trailer"><p>Trailer to come</p></div>
+      <div class="slot phone" data-slot="story"><p>Screenshot to come: the story page</p></div>
+      <div class="slot phone" data-slot="people"><p>Screenshot to come: the people in your life</p></div>
+      <div class="slot phone" data-slot="work"><p>Screenshot to come: work</p></div>
+      <div class="slot phone" data-slot="family"><p>Screenshot to come: the family tree</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="questions" id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div>
+      <details><summary>Can I play it yet?</summary><p>Not yet. A free test version goes out to a small group first. You can <a href="#test">ask to be in it</a>.</p></details>
+      <details><summary>Which phones will it run on?</summary><p>Android phones on Android 12 or newer, and iPhones.</p></details>
+      <details><summary>What does it cost?</summary><p>The game is free, with ads you choose to watch.</p></details>
+      <details><summary>Is it like BitLife?</summary><p>It’s the same kind of game: you live a life by making choices, a year at a time. Lifetimes puts more weight on the people around you, the pictures and what comes after you. We wrote a <a href="{{root}}games-like-bitlife/">guide to games like BitLife</a> if you’re comparing.</p></details>
+      <details><summary>What happens if I change phones?</summary><p>Your lives are included in your phone’s own backup. You can also save a backup file from Settings and restore it on another phone.</p></details>
+      <details><summary>Is it all right for children?</summary><p>It isn’t made for children under 13. Lives have illness, crime, break-ups and death in them.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="test" id="test">
+  <div class="wrap">
+    <h2>Be one of the first to grow old in it</h2>
+    <p>Send us a mail with the phone you have. We’ll write back when there’s a version for you to try, and that’s all we’ll use your address for.</p>
+    <div class="actions"><a class="button" href="{{mail:I’d like to test Lifetimes}}">Email us to test it</a> <button type="button" class="quiet" data-copy="{{email}}" hidden>Copy the address</button></div>
+    <p class="address">{{email}}</p>
+    <img class="crest" src="{{root}}assets/tree.webp" alt="" width="803" height="880" loading="lazy">
+  </div>
+</section>
+</main>

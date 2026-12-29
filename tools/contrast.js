@@ -1,0 +1,8 @@
+/** Measures the headline's worst contrast against the painted sky, at five sizes: node tools/contrast.js */
+const {execSync}=require('child_process');const path=require('path');const {chromium}=require(path.join(execSync('npm root -g').toString().trim(),'playwright'));const serve=require('./serve');
+(async()=>{const s=await serve(0);const b=await chromium.launch({channel:'chrome'});
+await Promise.all([[1440,900],[390,844],[1920,1080],[820,1180],[320,568]].map(async([w,h])=>{const p=await b.newPage({viewport:{width:w,height:h}});await p.goto(`http://localhost:${s.address().port}/`);await p.waitForTimeout(900);
+const boxes=await p.evaluate(()=>['.mark','.top .ask','.hero h1','.hero p','.hero .quiet'].map(q=>{const r=document.querySelector(q).getBoundingClientRect();return[q,r.x,r.y,r.width,r.height]}));
+await p.addStyleTag({content:'.hero *,.top *{color:transparent!important;border-color:transparent!important;text-decoration:none!important}.top img,.button{visibility:hidden}'});
+const png=(await p.screenshot()).toString('base64');
+console.log(w,JSON.stringify(await p.evaluate(async({png,boxes})=>{const i=new Image();i.src='data:image/png;base64,'+png;await i.decode();const c=new OffscreenCanvas(i.width,i.height).getContext('2d');c.drawImage(i,0,0);const f=v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4};return boxes.map(([q,x,y,W,H])=>{const d=c.getImageData(x,y,W,H).data;let m=99;for(let k=0;k<d.length;k+=4){const L=.2126*f(d[k])+.7152*f(d[k+1])+.0722*f(d[k+2]);m=Math.min(m,1.02/(L+.05))}return q+' '+m.toFixed(1)})},{png,boxes})));}));await b.close();s.close()})();

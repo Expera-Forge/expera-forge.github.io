@@ -1,0 +1,142 @@
+[
+ {
+  "when": "Age four",
+  "title": "The Stolen Toy",
+  "text": "A child at the playground has just pulled your best toy out of your hands. They’re looking right at you.",
+  "options": [
+   {
+    "title": "Cry loudly",
+    "desc": "As loud as you can. Somebody will come.",
+    "result": "You howled until every parent on the bench stood up. The toy came back, a little sandy.",
+    "effects": [
+     [
+      "Smarts",
+      -2
+     ],
+     [
+      "Happiness",
+      5
+     ]
+    ]
+   },
+   {
+    "title": "Snatch it back",
+    "desc": "It’s yours. You pull harder.",
+    "result": "You got it back. The other kid stared at you, and nobody shared anything for the rest of the day.",
+    "effects": [
+     [
+      "Happiness",
+      -5
+     ],
+     [
+      "Smarts",
+      5
+     ]
+    ]
+   },
+   {
+    "title": "Bite them",
+    "desc": "You have nearly all your teeth now.",
+    "result": "There was a lot of shouting, and some of it was yours. You went home without the toy.",
+    "effects": [
+     [
+      "Health",
+      -5
+     ],
+     [
+      "Happiness",
+      -15
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "when": "Age twenty-nine",
+  "title": "Reply All",
+  "text": "You just replied-all to the whole company with a message meant for one friend. It was about lunch, mostly.",
+  "options": [
+   {
+    "title": "Send a joke follow-up",
+    "desc": "Lean in.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      4
+     ]
+    ]
+   },
+   {
+    "title": "Apologise to everyone",
+    "desc": "A second email to everybody.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      -2
+     ],
+     [
+      "Smarts",
+      1
+     ]
+    ]
+   },
+   {
+    "title": "Say nothing, ever",
+    "desc": "It will pass. It will pass.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      -4
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "when": "Age seventy-eight",
+  "title": "The Loft",
+  "text": "The loft is full of fifty years of things: boxes of letters, a broken lamp, every school report your family ever had.",
+  "options": [
+   {
+    "title": "Clear it, box by box",
+    "desc": "Every box a whole afternoon.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      4
+     ],
+     [
+      "Health",
+      -1
+     ]
+    ]
+   },
+   {
+    "title": "Leave it for the family",
+    "desc": "They’ll know what matters.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      1
+     ]
+    ]
+   },
+   {
+    "title": "Burn the letters",
+    "desc": "Some things are only yours.",
+    "result": "",
+    "effects": [
+     [
+      "Happiness",
+      -3
+     ]
+    ]
+   }
+  ]
+ }
+]

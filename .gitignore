@@ -1,2 +1,6 @@
 .DS_Store
 Thumbs.db
+art-src/
+node_modules/
+.audit/
+dist/
